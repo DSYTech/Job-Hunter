@@ -55,4 +55,70 @@ Job Hunter is a web application designed to help job seekers analyze their resum
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/SaadAnsari123/Job-Hunter.git
-   cd job-hunter
+   cd Job-Hunter
+   ```
+
+2. **Navigate to the Application Directory**:
+   ```bash
+   cd "Job Hunter/jobhunt"
+   ```
+
+3. **Install Required Dependencies**:
+   ```bash
+   pip install flask PyPDF2 selenium docxtpl python-docx
+   ```
+   
+   Or install from requirements.txt (if available):
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Run the Application on Localhost**:
+   ```bash
+   python app.py
+   ```
+
+5. **Access the Application**:
+   - Open your web browser and navigate to:
+   ```
+   http://localhost:5000
+   ```
+   - The application will be running locally and ready to use.
+
+---
+
+## Running the Application
+
+### Local Development
+- Start the Flask development server:
+  ```bash
+  python app.py
+  ```
+- The app runs on `http://127.0.0.1:5000` by default
+- Debug mode is enabled for development
+- Press `CTRL+C` in the terminal to stop the server
+
+### Required System Dependencies
+- **Python 3.x** installed on your system
+- **Firefox Browser** (required for Selenium web scraping feature)
+- **GeckoDriver** (Firefox WebDriver for Selenium - optional for full job scraping functionality)
+
+---
+
+## Project Structure
+```
+Job-Hunter/
+├── Job Hunter/
+│   ├── jobhunt/
+│   │   ├── app.py                 # Main Flask application
+│   │   ├── resume_builder/        # Resume builder module
+│   │   │   ├── routes.py
+│   │   │   ├── templates/
+│   │   │   └── templates_docx/
+│   │   ├── templates/             # HTML templates
+│   │   ├── static/                # CSS, JavaScript, images
+│   │   └── uploads/               # User uploaded files
+│   └── homepage.py
+├── uploads/                        # Global uploads folder
+└── README.md
+```
